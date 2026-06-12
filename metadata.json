@@ -1,0 +1,6 @@
+{
+  "name": "CodeMind AI",
+  "description": "Codebase & file analysis, automated code review, execution flow understanding, and AI programming assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
